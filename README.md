@@ -41,7 +41,9 @@ pip install ultralytics==8.0.228 torch>=2.0.0 opencv-python numpy
 
 # ONNX导出依赖
 pip install onnx onnxsim
+```
 ![labels](https://github.com/user-attachments/assets/9a0e67cc-acd1-430d-a13b-260b07fb8fcc)
+
 <img width="3000" height="2250" alt="confusion_matrix_normalized" src="https://github.com/user-attachments/assets/c925a9c7-92b7-4a54-8a35-e2a0a11ef4c3" />
 <img width="3000" height="2250" alt="confusion_matrix" src="https://github.com/user-attachments/assets/1289e2b5-9603-4ab5-89a8-1b9c9ca9ea3a" />
 <img width="2250" height="1500" alt="BoxR_curve" src="https://github.com/user-attachments/assets/8621bb2a-0dbd-47a4-a492-d748137c9847" />
