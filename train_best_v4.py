@@ -3,9 +3,6 @@ from pathlib import Path
 from ultralytics import YOLO
 import datetime
 import os
-git remote add origin https://github.com/emjio/object-detection-for-book-phone.git
-git branch -M main
-git push -u origin main
 # ========== 全局修复：Windows兼容+显存优化 ==========
 # 1. 关闭PyTorch多进程共享内存（Windows必加）
 os.environ["PYTORCH_MULTIPROCESSING_SHARED_MEMORY"] = "False"
